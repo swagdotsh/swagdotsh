@@ -1,6 +1,6 @@
 <a href="https://swagrelated.com"><img width="750" height="100" alt="Untitled design-13" src="https://github.com/user-attachments/assets/7494c333-7c98-417b-b067-d862ce30655e" /></a>
 
-# hi, I'm adonis! 
+# hi! 
 
 i'm a 17-year-old computer engineering student who likes building software, making music, and creating basically anything I think is cool.
 
